@@ -1,4 +1,4 @@
-const APP_VERSIE = '20261208-1026';
+const APP_VERSIE = '20261208-1933';
 const OUTER = "M1922 978Q1916 949 1907 924Q1898 899 1886 875Q1873 851 1858 830Q1843 810 1832 798Q1820 786 1798 768Q1777 751 1752 738Q1726 724 1701 716Q1676 709 1651 706Q1626 704 1620 698Q1614 693 1612 682Q1609 670 1599 646Q1589 623 1570 595Q1550 567 1533 550Q1516 533 1498 520Q1481 506 1444 486Q1406 467 1380 459Q1354 451 1328 447Q1303 443 1270 443Q1238 443 1214 447Q1191 451 1172 457Q1153 463 1134 472Q1114 482 1090 500Q1065 518 1050 534Q1035 551 1029 554Q1023 556 1017 556Q1011 555 992 542Q973 529 953 519Q933 509 893 496Q853 483 812 478Q771 473 730 476Q689 479 652 488Q614 498 576 516Q537 534 508 555Q479 576 452 606Q425 635 410 662Q394 688 384 715Q375 742 371 769Q367 796 368 826Q369 856 364 862Q358 867 328 882Q297 896 266 920Q234 945 210 972Q187 999 168 1033Q148 1067 138 1094Q129 1122 125 1143Q121 1164 120 1194Q119 1224 122 1248Q125 1273 138 1312Q151 1352 161 1370Q171 1389 188 1412Q206 1436 224 1454Q242 1472 258 1485Q275 1498 294 1510Q312 1521 338 1533Q364 1545 409 1556Q454 1568 498 1570Q541 1572 588 1564Q634 1557 658 1549Q682 1541 701 1532Q720 1523 724 1523Q729 1523 738 1528Q748 1533 760 1552Q772 1570 792 1590Q812 1609 834 1624Q857 1639 879 1649Q901 1659 926 1666Q952 1674 981 1678Q1010 1683 1040 1684Q1069 1685 1108 1681Q1146 1677 1177 1670Q1208 1662 1230 1654Q1252 1646 1276 1634Q1300 1623 1320 1611Q1339 1599 1359 1584Q1379 1568 1396 1550Q1414 1533 1428 1516Q1441 1498 1452 1478Q1462 1459 1466 1456Q1470 1453 1481 1451Q1492 1449 1510 1454Q1528 1459 1550 1462Q1572 1465 1596 1464Q1620 1464 1635 1462Q1650 1459 1673 1452Q1696 1445 1714 1436Q1732 1428 1762 1408Q1791 1387 1813 1364Q1835 1342 1852 1318Q1870 1293 1884 1267Q1897 1241 1907 1212Q1917 1183 1923 1152Q1929 1120 1930 1088Q1932 1057 1930 1032Q1928 1007 1922 978Z";
 const INNER = "M1739 986Q1745 1012 1744 1034Q1742 1055 1740 1064Q1737 1073 1728 1091Q1718 1109 1706 1126Q1694 1143 1676 1159Q1658 1175 1648 1182Q1637 1190 1616 1198Q1596 1206 1566 1206Q1537 1206 1516 1200Q1496 1195 1477 1183Q1458 1171 1430 1144Q1402 1116 1386 1107Q1369 1098 1359 1096Q1349 1094 1327 1096Q1305 1099 1294 1104Q1284 1110 1276 1120Q1267 1130 1260 1148Q1252 1165 1251 1184Q1250 1204 1252 1220Q1255 1236 1254 1252Q1254 1267 1250 1290Q1246 1314 1240 1331Q1234 1348 1227 1358Q1220 1369 1209 1379Q1198 1389 1181 1397Q1164 1405 1146 1409Q1128 1413 1104 1416Q1079 1418 1049 1418Q1019 1417 996 1411Q974 1405 963 1398Q952 1390 948 1384Q943 1378 941 1368Q939 1357 939 1330Q939 1302 937 1289Q935 1276 926 1255Q918 1234 902 1214Q885 1194 875 1187Q865 1180 855 1176Q845 1172 832 1172Q820 1172 809 1178Q798 1183 785 1193Q772 1203 750 1226Q727 1250 698 1271Q669 1292 638 1306Q608 1319 578 1324Q547 1328 512 1324Q478 1319 455 1312Q432 1304 416 1296Q400 1288 390 1280Q379 1271 365 1254Q351 1236 342 1209Q334 1182 335 1164Q336 1147 344 1129Q351 1111 362 1098Q374 1086 391 1076Q408 1067 428 1062Q449 1058 462 1058Q475 1057 528 1060Q580 1062 596 1057Q611 1052 620 1044Q630 1035 638 1019Q646 1003 648 987Q649 971 642 955Q635 939 603 906Q571 873 566 850Q561 828 563 814Q565 799 574 780Q584 761 600 746Q617 732 629 724Q641 716 662 706Q684 697 702 693Q721 689 744 687Q766 685 792 687Q818 689 832 693Q847 697 859 704Q871 710 883 722Q895 733 907 752Q919 772 932 818Q944 865 954 884Q963 903 971 911Q979 919 988 924Q997 930 1010 934Q1022 938 1034 938Q1046 939 1062 933Q1078 927 1086 919Q1095 911 1102 900Q1109 890 1116 872Q1122 853 1128 808Q1134 762 1140 748Q1147 733 1156 721Q1165 709 1174 701Q1182 693 1206 681Q1229 669 1246 666Q1262 662 1284 664Q1305 666 1324 674Q1342 681 1356 690Q1370 700 1378 708Q1387 717 1394 730Q1402 742 1402 758Q1403 773 1392 814Q1380 856 1378 871Q1377 886 1380 896Q1383 906 1391 920Q1399 934 1411 946Q1423 957 1436 962Q1450 968 1474 966Q1498 965 1522 956Q1546 948 1582 926Q1618 903 1636 901Q1655 899 1668 904Q1682 908 1694 916Q1707 924 1720 942Q1733 960 1739 986Z";
 const SLEUTEL = 'fitwolkje-v1';
@@ -10,7 +10,7 @@ const MATEN = [['borsten','Borsten'],['taille','Taille'],['buik','Buik'],['heupe
 const POSES = [['voor','Voorkant'],['zij','Zijkant'],['achter','Achterkant']];
 
 /* ---------- opslag ---------- */
-const leeg = () => ({dagen:{}, vast:[], metingen:{}, trainingen:{}, oefeningen:['Dumbbell row','Bicep curl','Triceps extension','Reverse fly'], spiegel:[], spiegelVolgende:null, trofee:[], review:{}, beloningen:[{naam:'Lekker lang in bad',prijs:150},{naam:'Nieuwe stiften',prijs:500}], gekocht:[], aan:[], uitgegeven:0, startgewicht:null, gevierd:0, fotoPunten:{}, start:null, laatsteBackup:null, backupLater:null, profiel:null, doelGevierd:false});
+const leeg = () => ({dagen:{}, vast:[], metingen:{}, trainingen:{}, spiegel:[], spiegelVolgende:null, trofee:[], review:{}, beloningen:[{naam:'Lekker lang in bad',prijs:150},{naam:'Nieuwe stiften',prijs:500}], gekocht:[], aan:[], uitgegeven:0, startgewicht:null, gevierd:0, fotoPunten:{}, start:null, laatsteBackup:null, backupLater:null, profiel:null, doelGevierd:false});
 let S = leeg();
 try{ const r = localStorage.getItem(SLEUTEL); if(r) S = Object.assign(leeg(), JSON.parse(r)); }catch(e){}
 function bewaar(){ try{ localStorage.setItem(SLEUTEL, JSON.stringify(S)); }catch(e){ toast('Oeps, bewaren lukt niet. Maak even een back-up.'); } }
@@ -43,11 +43,21 @@ function onderdelen(d){
   return [d.gewicht!=null, maaltijdKlaar(d.eten[0]), maaltijdKlaar(d.eten[1]), maaltijdKlaar(d.eten[2]), d.water[0]&&d.water[1], !!d.wandel, d.stappen!=null, !!d.cal, !!d.win];
 }
 function ietsGedaan(d){ return d.gewicht!=null || Object.values(d.eten).some(maaltijdKlaar) || d.water.some(Boolean) || !!d.wandel || d.stappen!=null || !!d.cal || !!d.win; }
+const PT = {weeg:10, maaltijd:5, fles:5, wandel:15, stappen:10, cal:5, win:10, vol:15, training:20, trainweek:25};
 function dagPunten(d){
-  let n = [d.gewicht!=null, ...[0,1,2,3].map(i=>maaltijdKlaar(d.eten[i])), d.water[0], d.water[1], !!d.wandel, d.stappen!=null, !!d.cal, !!d.win].filter(Boolean).length*5;
-  const o = onderdelen(d); if(o.length && o.every(Boolean)) n += 10;
+  let n = 0;
+  if(d.gewicht!=null) n += PT.weeg;
+  n += [0,1,2,3].filter(i=>maaltijdKlaar(d.eten[i])).length*PT.maaltijd + d.water.filter(Boolean).length*PT.fles;
+  if(d.wandel) n += PT.wandel;
+  if(d.stappen!=null) n += PT.stappen;
+  if(d.cal) n += PT.cal;
+  if(d.win) n += PT.win;
+  const o = onderdelen(d); if(o.length && o.every(Boolean)) n += PT.vol;
   return n;
 }
+const trainingenIn = m => Object.keys(S.trainingen).filter(k=>maandag(k.slice(0,10))===m).sort();
+const trainWeken = () => [...new Set(Object.keys(S.trainingen).map(k=>maandag(k.slice(0,10))))].filter(m=>trainingenIn(m).length>=3).length;
+const pt = (n, klaar, extra='') => `<span class="pt ${klaar?'klaar':''}">${klaar?'✓ ':'+'}${n}${extra}</span>`;
 function kilos(){
   const w = Object.values(S.dagen).map(d=>d.gewicht).filter(x=>x!=null);
   if(S.startgewicht==null || !w.length) return 0;
@@ -55,7 +65,7 @@ function kilos(){
 }
 function punten(){
   let n = Object.values(S.dagen).reduce((a,d)=>a+dagPunten(d),0);
-  n += Object.keys(S.metingen).length*25 + Object.keys(S.fotoPunten).length*25 + Object.keys(S.trainingen).length*20 + S.spiegel.length*10 + kilos()*50;
+  n += Object.keys(S.metingen).length*25 + Object.keys(S.fotoPunten).length*25 + Object.keys(S.trainingen).length*PT.training + trainWeken()*PT.trainweek + S.spiegel.length*10 + kilos()*50;
   return Math.max(0, n - S.uitgegeven);
 }
 function reeks(){
@@ -79,7 +89,8 @@ const ACC = {
   mauveband:{naam:'Lila zweetband', prijs:200, svg:''}
 };
 function winnie(svg, o={}){
-  const band = S.aan.includes('goudband') ? '#f4b440' : S.aan.includes('mauveband') ? '#bca8c3' : '#f2cdd7';
+  const aan = o.aan || S.aan;
+  const band = aan.includes('goudband') ? '#f4b440' : aan.includes('mauveband') ? '#bca8c3' : '#f2cdd7';
   const vul = o.vul || 0, y = 660 + 760*(1-vul), id = svg.id || 'w';
   const ogen = o.slaap ? '<path d="M740 990q50 40 100 0M1100 990q50 40 100 0" fill="none" stroke="#15006b" stroke-width="22" stroke-linecap="round"/>'
     : '<ellipse cx="790" cy="985" rx="36" ry="46" fill="#15006b"/><ellipse cx="1150" cy="985" rx="36" ry="46" fill="#15006b"/><circle cx="802" cy="968" r="11" fill="#fff"/><circle cx="1162" cy="968" r="11" fill="#fff"/>';
@@ -92,7 +103,7 @@ function winnie(svg, o={}){
   <g clip-path="url(#uit-${id})" fill="none"><path d="M0 900Q970 650 2000 890" stroke="#15006b" stroke-width="150"/><path d="M0 900Q970 650 2000 890" stroke="${band}" stroke-width="122"/></g>
   <circle cx="660" cy="1085" r="46" fill="#f2cdd7"/><circle cx="1245" cy="1065" r="42" fill="#f2cdd7"/>
   <g transform="translate(970 1030) scale(1.25) translate(-970 -1030)">${ogen}${mond}</g>
-  ${S.aan.map(a => (ACC[a] && !(o.slaap && a==='zonnebril')) ? ACC[a].svg : '').join('')}</g>`;
+  ${aan.map(a => (ACC[a] && !(o.slaap && a==='zonnebril')) ? ACC[a].svg : '').join('')}</g>`;
 }
 
 /* ---------- pop-ups ---------- */
@@ -108,7 +119,7 @@ function feest(titel, tekst){
 let wasVol = null;
 function checkFeest(){
   const d = kijk(nu()), o = onderdelen(d), vol = o.length>0 && o.every(Boolean);
-  if(wasVol === false && vol){ feest(d.kleur==='rood'?'Mini-dag gehaald!':'Alles gedaan!', d.kleur==='rood'?'Op een rode dag is dit ENORM. 10 punten extra.':'Winnie maakt een vreugdesprongetje. 10 punten extra.'); }
+  if(wasVol === false && vol){ feest(d.kleur==='rood'?'Mini-dag gehaald!':'Alles gedaan!', d.kleur==='rood'?'Op een rode dag is dit ENORM. 15 punten extra.':'Winnie maakt een vreugdesprongetje. 15 punten extra.'); }
   wasVol = vol;
 }
 
@@ -201,7 +212,7 @@ function eten(){
   $('#k-eten').innerHTML = `<h2>Eten</h2><p class="klein">Tik een maaltijd open en vul hem daar in.</p>` + MOMENTEN.map((naam,i)=>{
     const m = d.eten[i] || {}, isOpen = open===i, v = S.vast.find(x=>x.moment===i && x.dagen.includes(weekdag(nu())));
     const snel = v && !maaltijdKlaar(m) && !isOpen;
-    return `<div class="maaltijd ${isOpen?'open':''}"><button class="mkop" data-a="open" data-i="${i}" aria-expanded="${isOpen}"><span>${naam}<small id="sub-${i}">${esc(maaltijdSub(i,d))}</small></span><span class="chip">${isOpen?'Klaar':maaltijdKlaar(m)?'Bekijk':'Invullen'}</span></button>
+    return `<div class="maaltijd ${isOpen?'open':''}"><button class="mkop" data-a="open" data-i="${i}" aria-expanded="${isOpen}"><span>${naam}<small id="sub-${i}">${esc(maaltijdSub(i,d))}</small></span><span class="rij" style="flex-wrap:nowrap">${pt(PT.maaltijd, maaltijdKlaar(m))}<span class="chip">${isOpen?'Klaar':maaltijdKlaar(m)?'Bekijk':'Invullen'}</span></span></button>
     ${snel?`<div class="keuzes" style="--n:2"><button class="knop" data-a="gegeten" data-i="${i}">Jep, gegeten</button><button class="knop lijn" data-a="open" data-i="${i}">Toch iets anders</button></div>`:''}
     ${isOpen?`<input type="time" aria-label="Hoe laat" data-veld="tijd" data-m="${i}" value="${esc(m.tijd||'')}"><input type="text" aria-label="Wat at je" placeholder="Wat at je?" data-veld="wat" data-m="${i}" value="${esc(m.wat||'')}">
     ${keuzes('soort',['💪 Voor mijn lijf','💛 Voor mijn ziel'],j=>m.soort===['lijf','ziel'][j],2,`data-m="${i}"`)}
@@ -218,12 +229,12 @@ function vandaag(){
   $('#k-meet').innerHTML = `<h2>${mn&&fn?'Meet- en fotodag!':mn?'Meetmomentje!':'Fotomomentje!'}</h2><p class="klein">Komt het nu niet uit? Dit kaartje wacht gezellig op je.</p><div class="rij">${mn?'<button class="knop" data-a="meten">Meten</button>':''}${fn?'<button class="knop" data-a="naar-fotos">Foto</button>':''}</div>`;
   $('#k-zondag').hidden = weekdag(k)!==6 || d.ziek || d.zondag;
   $('#k-zondag').innerHTML = `<h2>Zondagmomentje, 5 minuutjes</h2><p class="klein">Zet je vaste kost klaar en bedenk wanneer je 3 trainingen een plekje krijgen.</p><div class="rij"><button class="knop" data-a="tab" data-i="eten">Vaste kost</button><button class="tekst" data-a="zondag-klaar">Klaar</button></div>`;
-  $('#k-weeg').innerHTML = `<h2>Weegmomentje</h2><div class="rij" style="flex-wrap:nowrap"><input type="text" inputmode="decimal" id="kg" aria-label="Gewicht in kilo" placeholder="kg" value="${d.gewicht!=null?komma(d.gewicht):''}"><button class="knop" data-a="weeg">Bewaar</button></div>${d.gewicht!=null?'<p class="klein">Genoteerd. Je was er, en dat telt.</p>':''}`;
+  $('#k-weeg').innerHTML = `<h2 class="metpt">Weegmomentje ${pt(PT.weeg, d.gewicht!=null)}</h2><div class="rij" style="flex-wrap:nowrap"><input type="text" inputmode="decimal" id="kg" aria-label="Gewicht in kilo" placeholder="kg" value="${d.gewicht!=null?komma(d.gewicht):''}"><button class="knop" data-a="weeg">Bewaar</button></div>${d.gewicht!=null?'<p class="klein">Genoteerd. Je was er, en dat telt.</p>':''}`;
   eten();
-  $('#k-water').innerHTML = `<h2>Water</h2><p class="klein">2 flessen van 750 ml</p>${keuzes('water',['💧 Fles 1','💧 Fles 2'],i=>d.water[i],2)}`;
-  $('#k-wandel').innerHTML = `<h2>Even wandelen</h2><p class="klein">${d.ziek?'Vandaag niet, lekker liggen.':d.kleur==='rood'?'Hoeft niet, mag als bonus.':d.kleur==='oranje'?'Een klein rondje is ook goed.':'Buiten of op de loopband?'}</p>${keuzes('wandel',['🌳 Buiten','🏃‍♀️ Loopband'],i=>d.wandel===['buiten','loopband'][i],2)}<p class="klein">Stappen vandaag</p>${keuzes('stappen',STAPPEN,i=>d.stappen===i,3)}`;
-  $('#k-cal').innerHTML = `<h2>Binnen je calorieën?</h2>${keuzes('cal',['Ja','Bijna','Nee'],i=>d.cal===['ja','bijna','nee'][i],3)}${d.cal?'<p class="klein">Fijn dat je erbij stilstond.</p>':''}`;
-  $('#k-win').innerHTML = `<h2>Winmomentje</h2><p class="klein">Wat ging er lekker?</p><input type="text" id="win" aria-label="Winmomentje" placeholder="Hoe klein ook, het telt" value="${esc(d.win||'')}"><button class="knop" data-a="win" style="align-self:flex-start">Vier het</button>`;
+  $('#k-water').innerHTML = `<h2 class="metpt">Water ${pt(PT.fles, d.water[0]&&d.water[1], ' per fles')}</h2><p class="klein">2 flessen van 750 ml</p>${keuzes('water',['💧 Fles 1','💧 Fles 2'],i=>d.water[i],2)}`;
+  $('#k-wandel').innerHTML = `<h2 class="metpt">Even wandelen ${pt(PT.wandel, !!d.wandel)}</h2><p class="klein">${d.ziek?'Vandaag niet, lekker liggen.':d.kleur==='rood'?'Hoeft niet, mag als bonus.':d.kleur==='oranje'?'Een klein rondje is ook goed.':'Buiten of op de loopband?'}</p>${keuzes('wandel',['🌳 Buiten','🏃‍♀️ Loopband'],i=>d.wandel===['buiten','loopband'][i],2)}<p class="klein metpt">Stappen vandaag ${pt(PT.stappen, d.stappen!=null)}</p>${keuzes('stappen',STAPPEN,i=>d.stappen===i,3)}`;
+  $('#k-cal').innerHTML = `<h2 class="metpt">Binnen je calorieën? ${pt(PT.cal, !!d.cal)}</h2>${keuzes('cal',['Ja','Bijna','Nee'],i=>d.cal===['ja','bijna','nee'][i],3)}${d.cal?'<p class="klein">Fijn dat je erbij stilstond.</p>':''}`;
+  $('#k-win').innerHTML = `<h2 class="metpt">Winmomentje ${pt(PT.win, !!d.win)}</h2><p class="klein">Wat ging er lekker?</p><input type="text" id="win" aria-label="Winmomentje" placeholder="Hoe klein ook, het telt" value="${esc(d.win||'')}"><button class="knop" data-a="win" style="align-self:flex-start">Vier het</button>`;
   $('#k-spiegel').hidden = !(S.spiegelVolgende && k >= S.spiegelVolgende) || d.ziek;
   $('#k-spiegel').innerHTML = `<h2>Psst, spiegelmomentje</h2><p style="font-weight:700;color:var(--navy)">Wat zie je dat je mooi vindt?</p><input type="text" id="spiegel" aria-label="Wat zie je dat je mooi vindt"><div class="rij"><button class="knop" data-a="spiegel">In het potje</button><button class="tekst" data-a="spiegel-later">Nu even niet</button></div>`;
   const bezig = verschil(k,S.start), sinds = S.laatsteBackup ? verschil(k,S.laatsteBackup) : 999;
@@ -248,14 +259,12 @@ function tabEten(){
 
 /* ---------- Bewegen ---------- */
 function tabBewegen(){
-  const wk = weekdagen(nu()), gedaan = wk.filter(k=>S.trainingen[k]);
-  const eerder = Object.keys(S.trainingen).sort().reverse();
-  const laatst = naam => { for(const k of eerder){ const r = S.trainingen[k][naam]; if(r && (r.kg||r.rep)) return r; } return {}; };
-  const vd = S.trainingen[nu()] || {};
-  $('#v-bewegen').innerHTML = `<div class="kaart"><h2>Krachttraining deze week</h2><div class="keuzes" style="--n:3">${[0,1,2].map(i=>`<div class="keuze" style="display:flex;align-items:center;justify-content:center;${gedaan[i]?'background:var(--mint-l);border-color:var(--navy)':''}">${gedaan[i]?'✅ '+mooi(gedaan[i],{weekday:'short'}):'Training '+(i+1)}</div>`).join('')}</div>${gedaan.length>=3?'<p><b>3 van de 3. Sterke mama!</b></p>':''}</div>
-  <div class="kaart"><h2>Training van vandaag</h2><p class="klein">Kilo's en herhalingen mag, hoeft niet. In grijs zie je je vorige keer.</p>${S.oefeningen.map((o,i)=>{const r=vd[o]||{}, l=laatst(o); return `<div><div class="rij tussen"><b style="color:var(--navy)">${esc(o)}</b><button class="tekst" data-a="oef-weg" data-i="${i}">Weg</button></div><div class="rij" style="flex-wrap:nowrap"><input type="text" inputmode="decimal" class="oef" data-i="${i}" data-w="kg" placeholder="${esc(l.kg||'kg')}" value="${esc(r.kg||'')}" aria-label="${esc(o)} kilo"><input type="text" class="oef" data-i="${i}" data-w="rep" placeholder="${esc(l.rep||'herhalingen')}" value="${esc(r.rep||'')}" aria-label="${esc(o)} herhalingen"></div></div>`}).join('')}
-  <div class="rij" style="flex-wrap:nowrap"><input type="text" id="oef-nieuw" placeholder="Eigen oefening" aria-label="Nieuwe oefening"><button class="knop lijn" data-a="oef-bij">Erbij</button></div>
-  <button class="knop" data-a="training">${S.trainingen[nu()]?'Aanpassingen bewaren':'Training gedaan!'}</button></div>
+  const wk = weekdagen(nu()), gedaan = trainingenIn(maandag(nu())), totaal = Object.keys(S.trainingen).length;
+  const rondjes = Math.max(3, gedaan.length);
+  $('#v-bewegen').innerHTML = `<div class="kaart" style="text-align:center"><h2 class="metpt">Training deze week ${pt(PT.training, gedaan.length>=3, ' per keer')}</h2><p class="klein">Getraind? Tik een rondje aan. Maandag beginnen ze weer leeg.</p>
+  <div class="rondjes">${Array.from({length:rondjes},(_,i)=>{const k=gedaan[i]; return `<button class="rondje ${k?'vol':''}" data-a="train" data-i="${k||''}" aria-pressed="${!!k}" aria-label="Training ${i+1}">${k?'💪<small>'+mooi(k.slice(0,10),{weekday:'short'})+'</small>':i+1}</button>`}).join('')}</div>
+  ${gedaan.length>=3?`<p><b>${gedaan.length} keer getraind. Sterke mama!</b></p><button class="tekst" data-a="train" data-i="">+ Nog een extra keer</button>`:`<p class="klein">3 vol? Dan ${PT.trainweek} punten extra.</p>`}
+  <p style="font-weight:700;color:var(--navy)">${totaal?'Al '+totaal+' keer getraind!':'Je eerste training staat te wachten.'}</p></div>
   <div class="kaart"><h2>Wandelen deze week</h2>${wk.map(k=>{const d=kijk(k); return `<div class="item"><span>${mooi(k,{weekday:'long'})}</span><span class="klein">${d.wandel==='buiten'?'🌳 buiten':d.wandel==='loopband'?'🏃‍♀️ loopband':''} ${d.stappen!=null?STAPPEN[d.stappen]:''}</span></div>`}).join('')}</div>`;
 }
 
@@ -280,6 +289,39 @@ async function galerij(){
   ${f[set+'|'+pose]?`<button class="tekst" data-a="foto-weg">Foto ${POSES.find(p=>p[0]===pose)[1].toLowerCase()} van ${mooi(set)} verwijderen</button>`:''}`;
 }
 
+/* ---------- weekbloem ---------- */
+const BLAADJES = [
+  ['Training','🏋️‍♀️','#bca8c3'], ['Wandelen','🚶‍♀️','#8fd0b6'], ['Water','💧','#9d93cc'], ['Calorieën','🍽️','#f4b440'],
+  ['Eiwit bij ontbijt','🥚','#e79db1'], ['Fruit','🍎','#f2b8a0'], ['Winmomentje','⭐','#f9d77e']
+];
+function weekCijfers(m){
+  const ds = weekdagen(m).map(kijk), doel = Math.min(5, 7 - ds.filter(d=>d.ziek).length);
+  const tel = f => ds.reduce((a,d)=>a+Number(f(d)),0);
+  const waarden = [trainingenIn(m).length, tel(d=>!!d.wandel), tel(d=>d.water[0]&&d.water[1]), tel(d=>d.cal==='ja'?1:d.cal==='bijna'?.5:0), tel(d=>!!d.eten[0]?.e), tel(heeftFruit), tel(d=>!!d.win)];
+  return waarden.map((v,i)=>{ const van = i===0 ? 3 : doel; return {v, van, deel: van ? Math.min(1, v/van) : 0}; });
+}
+function bloem(m, groot){
+  const c = weekCijfers(m), alles = c.every(x=>x.deel>=1), id = 'bl-'+m+(groot?'g':'k');
+  const blad = 'M0 -18C-34 -40 -34 -100 0 -104C34 -100 34 -40 0 -18Z';
+  return `<svg viewBox="-135 -135 270 270" style="width:100%" role="img" aria-label="Weekbloem">${c.map((x,i)=>{ const [,e,kleur] = BLAADJES[i], hoek = i*360/7, r = x.deel ? 34 + 70*x.deel : 0;
+    return `<g transform="rotate(${hoek})"><clipPath id="${id}-${i}"><path d="${blad}"/></clipPath><path d="${blad}" fill="#fff"/><circle r="${r}" fill="${kleur}" clip-path="url(#${id}-${i})"/><path d="${blad}" fill="none" stroke="${kleur}" stroke-width="${groot?3:6}"/>${groot?`<text transform="translate(0 -120) rotate(${-hoek})" font-size="19" text-anchor="middle" dominant-baseline="central">${e}</text>`:''}</g>`; }).join('')}
+    <circle r="34" fill="${alles?'#ffe7ae':'#d7f7eb'}" stroke="#b1dfcd" stroke-width="5"/>
+    <g transform="scale(.084) translate(-950 -1045)"><circle cx="660" cy="1085" r="52" fill="#f2cdd7"/><circle cx="1245" cy="1065" r="48" fill="#f2cdd7"/>
+    <g transform="translate(970 1030) scale(1.25) translate(-970 -1030)"><ellipse cx="790" cy="985" rx="36" ry="46" fill="#15006b"/><ellipse cx="1150" cy="985" rx="36" ry="46" fill="#15006b"/><circle cx="802" cy="968" r="12" fill="#fff"/><circle cx="1162" cy="968" r="12" fill="#fff"/><path d="M905 1070q65 80 130 0z" fill="#15006b" stroke="#15006b" stroke-width="18" stroke-linejoin="round"/><path d="M940 1112q30 16 60 0" fill="#f2a7ba"/></g></g></svg>`;
+}
+const weekNaam = m => m===maandag(nu()) ? 'Deze week' : mooi(m,{day:'numeric',month:'short'})+' t/m '+mooi(plus(m,6),{day:'numeric',month:'short'});
+function weekDetail(m){
+  const c = weekCijfers(m), sterk = BLAADJES.filter((_,i)=>c[i].deel>=1).map(b=>b[0].toLowerCase());
+  return `<div style="max-width:270px;width:100%;align-self:center;margin:0 auto">${bloem(m,true)}</div>
+  ${sterk.length?`<p style="text-align:center;font-weight:700;color:var(--navy)">✨ Vol: ${sterk.join(', ')}</p>`:''}
+  <div>${BLAADJES.map(([n,e,k],i)=>`<div class="item"><span><span class="stip" style="background:${k}"></span>${e} ${n}</span><b style="color:var(--navy)">${c[i].v>c[i].van ? komma(c[i].v)+(i?' dagen':' keer') : komma(c[i].v)+' van '+c[i].van}${c[i].deel>=1?' ✓':''}</b></div>`).join('')}</div>`;
+}
+function weektuin(){
+  const begin = maandag([S.start, ...Object.keys(S.dagen), ...Object.keys(S.trainingen).map(k=>k.slice(0,10))].filter(Boolean).sort()[0] || nu());
+  const weken = []; for(let m = plus(maandag(nu()),-7); m >= begin && weken.length < 52; m = plus(m,-7)) weken.push(m);
+  return weken.length ? `<div class="tuin">${weken.map(m=>`<button data-a="week" data-i="${m}">${bloem(m)}<small>${mooi(m,{day:'numeric',month:'short'})}</small></button>`).join('')}</div><p class="klein">Tik op een bloem om die week terug te kijken.</p>` : '<p class="klein">Na deze week verschijnt hier je eerste bloem in het tuintje.</p>';
+}
+
 /* ---------- Mijn groei ---------- */
 function grafiek(){
   const ks = Object.keys(S.dagen).filter(k=>S.dagen[k].gewicht!=null).sort().slice(-90);
@@ -297,7 +339,8 @@ function tabGroei(){
   <div class="kaart"><h2>Mijn weeglijntje</h2>${grafiek()}${kilos()?`<p><b>🎉 ${kilos()} kilo gevierd</b></p>`:''}</div>
   <div class="kaart"><h2>Mijn maten</h2><p class="klein">Volgende meetmomentje: ${meetNodig()?'nu, als het uitkomt':mooi(volgende(nu(),14))}</p>${ms.length?`<table><tr><th>cm</th><th>Start</th><th>Nu</th><th>Verschil</th></tr>${MATEN.map(([id,n])=>{const a=eerste[id],b=laatste[id]; const v=a!=null&&b!=null?Math.round((b-a)*10)/10:null; return `<tr><td>${n}</td><td>${a!=null?komma(a):''}</td><td>${b!=null?komma(b):''}</td><td>${v==null?'':(v>0?'+':'')+komma(v)}</td></tr>`}).join('')}</table>`:''}<button class="knop" data-a="meten">Nu meten</button></div>
   <div class="kaart" id="fotokaart"><h2>Mijn foto's</h2><p class="klein">Volgende fotomomentje: ${fotoNodig()?'nu, als het uitkomt':mooi(volgende(nu(),28))}. Maak de foto eerst met je camera en kies hem hier. Bewaar het origineel ook zelf.</p><div id="galerij"></div></div>
-  <div class="kaart"><h2>Mijn weekterugblik</h2><p>🏋️‍♀️ ${wk.filter(k=>S.trainingen[k]).length}x training · 🚶‍♀️ ${wk.filter(k=>kijk(k).wandel).length}x gewandeld · 🏆 ${wk.filter(k=>kijk(k).win).length} wins</p><label class="klein">Wat ging lekker?<textarea rows="2" data-review="goed">${esc(rv.goed||'')}</textarea></label><label class="klein">Wat maak ik volgende week makkelijker?<textarea rows="2" data-review="makkelijk">${esc(rv.makkelijk||'')}</textarea></label></div>
+  <div class="kaart"><h2>Mijn weekbloem</h2><p class="klein">Training is vol bij 3 keer, de rest bij 5 dagen. Perfect hoeft niet.</p>${weekDetail(m)}<label class="klein">Wat ging lekker?<textarea rows="2" data-review="goed">${esc(rv.goed||'')}</textarea></label><label class="klein">Wat maak ik volgende week makkelijker?<textarea rows="2" data-review="makkelijk">${esc(rv.makkelijk||'')}</textarea></label></div>
+  <div class="kaart"><h2>Mijn weektuintje</h2>${weektuin()}</div>
   <div class="kaart"><h2>Wins zonder weegschaal</h2><div class="rij" style="flex-wrap:nowrap"><input type="text" id="trofee" placeholder="Broek zit lekkerder!" aria-label="Nieuwe win"><button class="knop lijn" data-a="trofee">Erbij</button></div>${S.trofee.slice().reverse().map(t=>`<div class="item"><span>🏆 ${esc(t.t)}</span><span class="klein">${mooi(t.d)}</span></div>`).join('')}${wins.map(k=>`<div class="item"><span>⭐ ${esc(S.dagen[k].win)}</span><span class="klein">${mooi(k)}</span></div>`).join('')}</div>
   <div class="kaart" style="background:#fbeaef"><h2>Mijn spiegelpotje</h2>${S.spiegel.length?S.spiegel.slice().reverse().map(t=>`<div class="item"><span>💗 ${esc(t.t)}</span><span class="klein">${mooi(t.d)}</span></div>`).join(''):'<p class="klein">Hier verzamel je wat je mooi vindt.</p>'}<button class="tekst" data-a="spiegel-nu" style="align-self:flex-start">Nu een spiegelmomentje</button></div>`;
   galerij();
@@ -311,11 +354,12 @@ function meetVel(){
 function tabMeer(){
   const saldo = punten();
   $('#v-meer').innerHTML = `<div class="kaart" id="spaarpot"><h2>Spaarpot: ${saldo} punten</h2>${S.beloningen.map((b,i)=>`<div class="item"><span>${esc(b.naam)}<br><span class="klein">${b.prijs} punten</span></span><span class="rij"><button class="tekst" data-a="bel-weg" data-i="${i}">Weg</button><button class="knop lijn" data-a="bel-koop" data-i="${i}" ${saldo<b.prijs?'disabled style="opacity:.4"':''}>Verzilver</button></span></div>`).join('')}<div class="rij" style="flex-wrap:nowrap"><input type="text" id="bel-naam" placeholder="Eigen beloning" aria-label="Eigen beloning"><input type="text" inputmode="numeric" id="bel-prijs" placeholder="punten" aria-label="Punten" style="max-width:95px"><button class="knop lijn" data-a="bel-bij">+</button></div></div>
-  <div class="kaart"><h2>Winnie's sportkastje</h2><svg id="kastwolk" style="width:180px;align-self:center;overflow:visible" role="img" aria-label="Winnie"></svg>${Object.entries(ACC).map(([id,a])=>{const van=S.gekocht.includes(id), aan=S.aan.includes(id); return `<div class="item"><span>${a.naam}<br><span class="klein">${van?'van jou':a.prijs+' punten'}</span></span><button class="knop lijn" data-a="acc" data-i="${id}" ${!van&&saldo<a.prijs?'disabled style="opacity:.4"':''}>${aan?'Uitdoen':van?'Aandoen':'Koop'}</button></div>`}).join('')}</div>
+  <div class="kaart"><h2>Winnie's sportkastje</h2><svg id="kastwolk" style="width:180px;align-self:center;overflow:visible" role="img" aria-label="Winnie"></svg><p class="klein">Zo staat het Winnie. Wat je koopt blijft van jou, wisselen mag altijd.</p><div class="kast">${Object.entries(ACC).map(([id,a])=>{const van=S.gekocht.includes(id), aan=S.aan.includes(id), teWeinig=!van&&saldo<a.prijs; return `<div class="spulletje ${aan?'aan':''}"><svg id="pas-${id}" data-pas="${id}" role="img" aria-label="Winnie met ${a.naam}"></svg><b>${a.naam}</b><span class="klein">${van?(aan?'nu aan':'van jou'):a.prijs+' punten'}</span><button class="knop lijn" data-a="acc" data-i="${id}" ${teWeinig?'disabled style="opacity:.4"':''}>${aan?'Uitdoen':van?'Aandoen':'Koop'}</button></div>`}).join('')}</div></div>
   <div class="kaart"><h2>Back-up</h2><p class="klein">Alles staat alleen op deze telefoon. ${S.laatsteBackup?'Laatste back-up: '+mooi(S.laatsteBackup)+'.':''}</p><button class="knop" data-a="backup-bestand">Back-up met foto's (bestand)</button><button class="knop lijn" data-a="backup-code">Kopieer back-up zonder foto's</button><label class="knop lijn wissel">Back-upbestand terugzetten<input type="file" id="terug-bestand" accept=".json,.txt,application/json,text/plain"></label><button class="tekst" data-a="backup-plak">Back-upcode plakken</button></div>
   <div class="kaart"><h2>Mijn profiel</h2><p class="klein">Je start, je streefpunt en je waarom.</p><button class="knop" data-a="profiel">Bekijken en aanpassen</button></div>
   <div class="kaart"><h2>Zo werkt het</h2><p>Niks moet. Je krijgt punten voor invullen en er zijn, wat het getal ook zegt.</p><p>Elke hele kilo onder je start is een feestje.</p><p>Een echt pingeltje voor het meten? Zet in je iPhone een herinnering op zondagochtend, elke 2 weken, vanaf 13 december.</p></div>`;
   winnie($('#kastwolk'), {vul:1});
+  document.querySelectorAll('[data-pas]').forEach(s=>winnie(s, {vul:1, aan:[s.dataset.pas]}));
 }
 
 /* ---------- navigatie ---------- */
@@ -405,9 +449,15 @@ const A = {
   'v-soort': i => { nieuw.soort = ['lijf','ziel'][i]; }, 'v-stof': i => { const s = ['e','f','v'][i]; nieuw[s] = !nieuw[s]; },
   'vast-bewaar': () => { if(!nieuw.naam.trim() || !nieuw.dagen.length){ toast('Geef je maaltijd een naam en tik minstens één dag aan.'); return false; } S.vast.push({...nieuw, naam:nieuw.naam.trim()}); nieuw = {moment:0,dagen:[],soort:'lijf',e:false,f:false,v:false,naam:''}; },
   'vast-weg': i => { S.vast.splice(+i,1); },
-  'oef-bij': () => { const t = $('#oef-nieuw').value.trim(); if(t && !S.oefeningen.includes(t)) S.oefeningen.push(t); },
-  'oef-weg': i => { S.oefeningen.splice(+i,1); },
-  training: () => { const eerste = !S.trainingen[nu()], r = {}; document.querySelectorAll('.oef').forEach(e=>{ const n = S.oefeningen[e.dataset.i]; if(e.value.trim()) (r[n] = r[n]||{})[e.dataset.w] = e.value.trim(); }); S.trainingen[nu()] = r; bewaar(); render(); if(eerste) feest('Training gedaan!','Sterker dan gisteren. 20 punten.'); return false; },
+  train: k => {
+    if(k){ vel(`<h2>Vinkje weghalen?</h2><button class="knop" data-a="train-weg" data-i="${k}">Ja, haal weg</button><button class="tekst" data-a="dicht">Laat staan</button>`); return false; }
+    let key = nu(), n = 2; while(S.trainingen[key]) key = nu()+'#'+n++;
+    S.trainingen[key] = true; bewaar(); render();
+    if(trainingenIn(maandag(nu())).length===3) feest('3 van de 3!','Wat een sterke week. '+(PT.training+PT.trainweek)+' punten erbij.');
+    else feest('Training gedaan!','Sterker dan gisteren. '+PT.training+' punten.');
+    return false; },
+  'train-weg': k => { delete S.trainingen[k]; dicht(); },
+  week: m => { vel(`<h2>${weekNaam(m)}</h2>${weekDetail(m)}<button class="knop" data-a="dicht">Sluiten</button>`); return false; },
   trofee: () => { const t = $('#trofee').value.trim(); if(!t) return false; S.trofee.push({d:nu(),t}); confetti(); },
   'bel-bij': () => { const n = $('#bel-naam').value.trim(), p = Math.round(getal($('#bel-prijs').value)||0); if(n && p>0) S.beloningen.push({naam:n,prijs:p}); },
   'bel-weg': i => { S.beloningen.splice(+i,1); },
