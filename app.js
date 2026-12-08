@@ -1,4 +1,4 @@
-const APP_VERSIE = '20261208-1012';
+const APP_VERSIE = '20261208-1026';
 const OUTER = "M1922 978Q1916 949 1907 924Q1898 899 1886 875Q1873 851 1858 830Q1843 810 1832 798Q1820 786 1798 768Q1777 751 1752 738Q1726 724 1701 716Q1676 709 1651 706Q1626 704 1620 698Q1614 693 1612 682Q1609 670 1599 646Q1589 623 1570 595Q1550 567 1533 550Q1516 533 1498 520Q1481 506 1444 486Q1406 467 1380 459Q1354 451 1328 447Q1303 443 1270 443Q1238 443 1214 447Q1191 451 1172 457Q1153 463 1134 472Q1114 482 1090 500Q1065 518 1050 534Q1035 551 1029 554Q1023 556 1017 556Q1011 555 992 542Q973 529 953 519Q933 509 893 496Q853 483 812 478Q771 473 730 476Q689 479 652 488Q614 498 576 516Q537 534 508 555Q479 576 452 606Q425 635 410 662Q394 688 384 715Q375 742 371 769Q367 796 368 826Q369 856 364 862Q358 867 328 882Q297 896 266 920Q234 945 210 972Q187 999 168 1033Q148 1067 138 1094Q129 1122 125 1143Q121 1164 120 1194Q119 1224 122 1248Q125 1273 138 1312Q151 1352 161 1370Q171 1389 188 1412Q206 1436 224 1454Q242 1472 258 1485Q275 1498 294 1510Q312 1521 338 1533Q364 1545 409 1556Q454 1568 498 1570Q541 1572 588 1564Q634 1557 658 1549Q682 1541 701 1532Q720 1523 724 1523Q729 1523 738 1528Q748 1533 760 1552Q772 1570 792 1590Q812 1609 834 1624Q857 1639 879 1649Q901 1659 926 1666Q952 1674 981 1678Q1010 1683 1040 1684Q1069 1685 1108 1681Q1146 1677 1177 1670Q1208 1662 1230 1654Q1252 1646 1276 1634Q1300 1623 1320 1611Q1339 1599 1359 1584Q1379 1568 1396 1550Q1414 1533 1428 1516Q1441 1498 1452 1478Q1462 1459 1466 1456Q1470 1453 1481 1451Q1492 1449 1510 1454Q1528 1459 1550 1462Q1572 1465 1596 1464Q1620 1464 1635 1462Q1650 1459 1673 1452Q1696 1445 1714 1436Q1732 1428 1762 1408Q1791 1387 1813 1364Q1835 1342 1852 1318Q1870 1293 1884 1267Q1897 1241 1907 1212Q1917 1183 1923 1152Q1929 1120 1930 1088Q1932 1057 1930 1032Q1928 1007 1922 978Z";
 const INNER = "M1739 986Q1745 1012 1744 1034Q1742 1055 1740 1064Q1737 1073 1728 1091Q1718 1109 1706 1126Q1694 1143 1676 1159Q1658 1175 1648 1182Q1637 1190 1616 1198Q1596 1206 1566 1206Q1537 1206 1516 1200Q1496 1195 1477 1183Q1458 1171 1430 1144Q1402 1116 1386 1107Q1369 1098 1359 1096Q1349 1094 1327 1096Q1305 1099 1294 1104Q1284 1110 1276 1120Q1267 1130 1260 1148Q1252 1165 1251 1184Q1250 1204 1252 1220Q1255 1236 1254 1252Q1254 1267 1250 1290Q1246 1314 1240 1331Q1234 1348 1227 1358Q1220 1369 1209 1379Q1198 1389 1181 1397Q1164 1405 1146 1409Q1128 1413 1104 1416Q1079 1418 1049 1418Q1019 1417 996 1411Q974 1405 963 1398Q952 1390 948 1384Q943 1378 941 1368Q939 1357 939 1330Q939 1302 937 1289Q935 1276 926 1255Q918 1234 902 1214Q885 1194 875 1187Q865 1180 855 1176Q845 1172 832 1172Q820 1172 809 1178Q798 1183 785 1193Q772 1203 750 1226Q727 1250 698 1271Q669 1292 638 1306Q608 1319 578 1324Q547 1328 512 1324Q478 1319 455 1312Q432 1304 416 1296Q400 1288 390 1280Q379 1271 365 1254Q351 1236 342 1209Q334 1182 335 1164Q336 1147 344 1129Q351 1111 362 1098Q374 1086 391 1076Q408 1067 428 1062Q449 1058 462 1058Q475 1057 528 1060Q580 1062 596 1057Q611 1052 620 1044Q630 1035 638 1019Q646 1003 648 987Q649 971 642 955Q635 939 603 906Q571 873 566 850Q561 828 563 814Q565 799 574 780Q584 761 600 746Q617 732 629 724Q641 716 662 706Q684 697 702 693Q721 689 744 687Q766 685 792 687Q818 689 832 693Q847 697 859 704Q871 710 883 722Q895 733 907 752Q919 772 932 818Q944 865 954 884Q963 903 971 911Q979 919 988 924Q997 930 1010 934Q1022 938 1034 938Q1046 939 1062 933Q1078 927 1086 919Q1095 911 1102 900Q1109 890 1116 872Q1122 853 1128 808Q1134 762 1140 748Q1147 733 1156 721Q1165 709 1174 701Q1182 693 1206 681Q1229 669 1246 666Q1262 662 1284 664Q1305 666 1324 674Q1342 681 1356 690Q1370 700 1378 708Q1387 717 1394 730Q1402 742 1402 758Q1403 773 1392 814Q1380 856 1378 871Q1377 886 1380 896Q1383 906 1391 920Q1399 934 1411 946Q1423 957 1436 962Q1450 968 1474 966Q1498 965 1522 956Q1546 948 1582 926Q1618 903 1636 901Q1655 899 1668 904Q1682 908 1694 916Q1707 924 1720 942Q1733 960 1739 986Z";
 const SLEUTEL = 'fitwolkje-v1';
@@ -10,7 +10,7 @@ const MATEN = [['borsten','Borsten'],['taille','Taille'],['buik','Buik'],['heupe
 const POSES = [['voor','Voorkant'],['zij','Zijkant'],['achter','Achterkant']];
 
 /* ---------- opslag ---------- */
-const leeg = () => ({dagen:{}, vast:[], metingen:{}, trainingen:{}, oefeningen:['Dumbbell row','Bicep curl','Triceps extension','Reverse fly'], spiegel:[], spiegelVolgende:null, trofee:[], review:{}, beloningen:[{naam:'Lekker lang in bad',prijs:150},{naam:'Nieuwe stiften',prijs:500}], gekocht:[], aan:[], uitgegeven:0, startgewicht:null, gevierd:0, fotoPunten:{}, start:null, laatsteBackup:null, backupLater:null});
+const leeg = () => ({dagen:{}, vast:[], metingen:{}, trainingen:{}, oefeningen:['Dumbbell row','Bicep curl','Triceps extension','Reverse fly'], spiegel:[], spiegelVolgende:null, trofee:[], review:{}, beloningen:[{naam:'Lekker lang in bad',prijs:150},{naam:'Nieuwe stiften',prijs:500}], gekocht:[], aan:[], uitgegeven:0, startgewicht:null, gevierd:0, fotoPunten:{}, start:null, laatsteBackup:null, backupLater:null, profiel:null, doelGevierd:false});
 let S = leeg();
 try{ const r = localStorage.getItem(SLEUTEL); if(r) S = Object.assign(leeg(), JSON.parse(r)); }catch(e){}
 function bewaar(){ try{ localStorage.setItem(SLEUTEL, JSON.stringify(S)); }catch(e){ toast('Oeps, bewaren lukt niet. Maak even een back-up.'); } }
@@ -115,6 +115,60 @@ function checkFeest(){
 /* ---------- bouwstenen ---------- */
 const keuzes = (a, opties, aan, n, extra='') => `<div class="keuzes" style="--n:${n}">${opties.map((o,i)=>`<button class="keuze" data-a="${a}" data-i="${i}" ${extra} aria-pressed="${aan(i)}">${o}</button>`).join('')}</div>`;
 
+/* ---------- profiel ---------- */
+const DOELEN = ['Meer energie','Sterker worden','Lekkerder in mijn kleren','Fitter meedoen thuis','Trots op mezelf','Beter in mijn vel'];
+let W = null; // concept van het welkomstrondje: {stap, alles, ...velden}
+const gewichtOk = w => w!=null && w>30 && w<300;
+function concept(alles){
+  const p = S.profiel || {};
+  W = {stap:0, alles, start:S.startgewicht!=null?komma(S.startgewicht):'', streef:p.streef!=null?komma(p.streef):'', doelen:[...(p.doelen||[])], eigen:p.eigen||'', waarom:p.waarom||'', steun:p.steun||''};
+}
+const veld = (id, label, extra='') => `<label class="klein">${label}<input type="text" data-w="${id}" value="${esc(W[id])}" ${extra}></label>`;
+const vak = (id, label, voorbeeld) => `<label class="klein">${label}<textarea rows="3" data-w="${id}" placeholder="${voorbeeld}">${esc(W[id])}</textarea></label>`;
+const STAPPEN_W = [
+  () => `<h2>Waar sta je en waar wil je heen?</h2><p class="klein">Alleen voor jou. Weet je het nog niet? Laat gerust leeg.</p>${veld('start','Mijn startgewicht in kg','inputmode="decimal" placeholder="kg"')}${veld('streef','Mijn streefgewicht in kg','inputmode="decimal" placeholder="kg"')}`,
+  () => `<h2>Wat wil je voelen of kunnen?</h2><p class="klein">Tik aan wat past, meer mag.</p><div class="keuzes" style="--n:2">${DOELEN.map((d,i)=>`<button class="keuze" data-a="w-doel" data-i="${i}" aria-pressed="${W.doelen.includes(d)}">${d}</button>`).join('')}</div>${veld('eigen','Of in je eigen woorden','placeholder="Zonder puffen de trap op"')}`,
+  () => `<h2>Waarom wil je dit?</h2>${vak('waarom','Je mag zo eerlijk zijn als je wilt','Omdat ik...')}`,
+  () => `<h2>Een briefje voor een lastige dag</h2>${vak('steun','Wat wil je dan van jezelf horen?','Hé, één klein dingetje is genoeg...')}<p class="klein">Dit laat ik je zien op een rode dag.</p>`
+];
+function tekenWelkom(){
+  let el = $('#welkom');
+  if(!W){ el.hidden = true; el.innerHTML = ''; document.body.style.overflow = ''; return; }
+  const was = el.hidden; el.hidden = false; document.body.style.overflow = 'hidden';
+  const n = STAPPEN_W.length;
+  if(W.alles) el.innerHTML = `<div class="wrap"><h1>Mijn profiel</h1>${STAPPEN_W.map(f=>`<div class="kaart">${f()}</div>`).join('')}<button class="knop" data-a="w-klaar">Bewaar</button><button class="tekst" data-a="w-sluit">Sluiten zonder bewaren</button></div>`;
+  else if(W.stap===0) el.innerHTML = `<div class="wrap" style="text-align:center"><svg id="welkomwolk" style="width:220px;align-self:center;overflow:visible" role="img" aria-label="Winnie"></svg><h1>Hoi, ik ben Winnie!</h1><p>Leuk dat je er bent. Zullen we even kennismaken? Vier kleine vraagjes, en je mag alles overslaan of later aanpassen.</p><button class="knop" data-a="w-verder">Ja, gezellig</button><button class="tekst" data-a="w-later">Nu even niet</button><button class="tekst" data-a="w-backup">Ik heb al een back-up</button></div>`;
+  else el.innerHTML = `<div class="wrap"><p class="klein">Vraagje ${W.stap} van ${n}</p><div class="balk" style="background:var(--rand)"><i style="width:${W.stap/n*100}%"></i></div><div class="kaart">${STAPPEN_W[W.stap-1]()}</div><button class="knop" data-a="${W.stap===n?'w-klaar':'w-verder'}">${W.stap===n?'Klaar, we gaan!':'Verder'}</button><button class="tekst" data-a="w-terug">Terug</button></div>`;
+  if($('#welkomwolk')) winnie($('#welkomwolk'), {vul:1});
+  if(was) el.scrollTop = 0;
+}
+function gewichtenKloppen(){
+  const fout = ['start','streef'].some(k => W[k].trim() && !gewichtOk(getal(W[k])));
+  if(fout) toast('Kijk even naar je gewicht, dat getal lijkt niet te kloppen.');
+  return !fout;
+}
+function bewaarProfiel(){
+  const start = getal(W.start), streef = getal(W.streef), oud = S.profiel || {};
+  const eerste = !S.profiel || !S.profiel.ingevuld;
+  if(start!==S.startgewicht && (start!=null || W.alles)){ S.startgewicht = start; S.gevierd = kilos(); }
+  S.profiel = {streef, doelen:W.doelen, eigen:W.eigen.trim(), waarom:W.waarom.trim(), steun:W.steun.trim(), ingevuld:true, sinds:oud.sinds || nu()};
+  if(oud.streef !== streef) S.doelGevierd = false;
+  const alles = W.alles; W = null; bewaar(); render(); tekenWelkom(); scrollTo(0,0);
+  if(eerste && !alles) feest('Jouw profiel staat!','Je vindt het altijd terug bij Meer. We doen dit samen, stapje voor stapje.');
+}
+function laatsteGewicht(){ const k = Object.keys(S.dagen).filter(k=>S.dagen[k].gewicht!=null).sort().pop(); return k ? S.dagen[k].gewicht : null; }
+function profielKaart(){
+  const p = S.profiel || {}, start = S.startgewicht, streef = p.streef, nuKg = laatsteGewicht() ?? start;
+  const wil = [...(p.doelen||[]), p.eigen].filter(Boolean);
+  const pct = start!=null && streef!=null && start>streef ? Math.max(0, Math.min(100, Math.round((start-nuKg)/(start-streef)*100))) : null;
+  const regel = (kop, t) => t ? `<div><h3>${kop}</h3><p style="white-space:pre-wrap">${esc(t)}</p></div>` : '';
+  const getallen = [['Start',start],['Nu',nuKg],['Streef',streef]].filter(x=>x[1]!=null);
+  return `<h2>Mijn waarom</h2>${getallen.length?`<div class="stats" style="grid-template-columns:repeat(${getallen.length},1fr)">${getallen.map(([n,v])=>`<div><b>${komma(v)}</b><span class="klein">${n}</span></div>`).join('')}</div>`:''}
+  ${pct!=null?`<div class="balk" style="background:var(--rand)"><i style="width:${pct}%"></i></div>`:''}
+  ${regel('Dit wil ik', wil.join(' · '))}${regel('Omdat', p.waarom)}${regel('Voor een lastige dag', p.steun)}
+  ${!wil.length && !p.waarom && !p.steun && !getallen.length?'<p class="klein">Nog leeg. Vul het in wanneer jij er zin in hebt.</p>':''}`;
+}
+
 /* ---------- Vandaag ---------- */
 let open = null, anders = {};
 function tekstWinnie(d){
@@ -133,8 +187,9 @@ function kop(){
   winnie($('#wolk'), {vul:o.length?n/o.length:0, slaap:!!d.ziek, roze:d.ziek||d.kleur==='rood'});
   $('#ballon').textContent = tekstWinnie(d);
   $('#stats').innerHTML = `<div><b>${d.ziek?'💤':n+'/'+o.length}</b><span class="klein">vandaag</span></div><div><b>${reeks()}</b><span class="klein">dagen op rij</span></div><button data-a="naar-spaarpot"><b>${punten()}</b><span class="klein">punten</span></button>`;
+  $('#waarom-knop').innerHTML = `<button class="tekst" data-a="waarom">💗 Mijn waarom</button>`;
   const mini = $('#k-mini'); mini.hidden = !(d.kleur==='rood' && !d.ziek);
-  if(!mini.hidden) mini.innerHTML = `<h2>Je mini-dag</h2>${['Eiwit bij je ontbijt','Een stuk fruit','1 winmomentje'].map((t,i)=>`<p>${o[i]?'✅':'⚪'} ${t}</p>`).join('')}<p class="klein">De rest hoeft niet. Wandelen mag als bonus.</p>`;
+  if(!mini.hidden) mini.innerHTML = `<h2>Je mini-dag</h2>${['Eiwit bij je ontbijt','Een stuk fruit','1 winmomentje'].map((t,i)=>`<p>${o[i]?'✅':'⚪'} ${t}</p>`).join('')}<p class="klein">De rest hoeft niet. Wandelen mag als bonus.</p>${S.profiel?.steun?`<p style="font-weight:700;color:var(--navy);white-space:pre-wrap">💌 Van jezelf: ${esc(S.profiel.steun)}</p>`:''}`;
 }
 function maaltijdSub(i, d){
   const m = d.eten[i], v = S.vast.find(x=>x.moment===i && x.dagen.includes(weekdag(nu())));
@@ -238,7 +293,8 @@ function tabGroei(){
   const ms = Object.keys(S.metingen).sort(), eerste = S.metingen[ms[0]], laatste = S.metingen[ms[ms.length-1]];
   const wk = weekdagen(nu()), m = maandag(nu()), rv = S.review[m]||{};
   const wins = Object.keys(S.dagen).filter(k=>S.dagen[k].win).sort().reverse().slice(0,10);
-  $('#v-groei').innerHTML = `<div class="kaart"><h2>Mijn weeglijntje</h2>${grafiek()}${kilos()?`<p><b>🎉 ${kilos()} kilo gevierd</b></p>`:''}</div>
+  $('#v-groei').innerHTML = `<div class="kaart">${profielKaart()}<button class="tekst" data-a="profiel" style="align-self:flex-start">Aanpassen</button></div>
+  <div class="kaart"><h2>Mijn weeglijntje</h2>${grafiek()}${kilos()?`<p><b>🎉 ${kilos()} kilo gevierd</b></p>`:''}</div>
   <div class="kaart"><h2>Mijn maten</h2><p class="klein">Volgende meetmomentje: ${meetNodig()?'nu, als het uitkomt':mooi(volgende(nu(),14))}</p>${ms.length?`<table><tr><th>cm</th><th>Start</th><th>Nu</th><th>Verschil</th></tr>${MATEN.map(([id,n])=>{const a=eerste[id],b=laatste[id]; const v=a!=null&&b!=null?Math.round((b-a)*10)/10:null; return `<tr><td>${n}</td><td>${a!=null?komma(a):''}</td><td>${b!=null?komma(b):''}</td><td>${v==null?'':(v>0?'+':'')+komma(v)}</td></tr>`}).join('')}</table>`:''}<button class="knop" data-a="meten">Nu meten</button></div>
   <div class="kaart" id="fotokaart"><h2>Mijn foto's</h2><p class="klein">Volgende fotomomentje: ${fotoNodig()?'nu, als het uitkomt':mooi(volgende(nu(),28))}. Maak de foto eerst met je camera en kies hem hier. Bewaar het origineel ook zelf.</p><div id="galerij"></div></div>
   <div class="kaart"><h2>Mijn weekterugblik</h2><p>🏋️‍♀️ ${wk.filter(k=>S.trainingen[k]).length}x training · 🚶‍♀️ ${wk.filter(k=>kijk(k).wandel).length}x gewandeld · 🏆 ${wk.filter(k=>kijk(k).win).length} wins</p><label class="klein">Wat ging lekker?<textarea rows="2" data-review="goed">${esc(rv.goed||'')}</textarea></label><label class="klein">Wat maak ik volgende week makkelijker?<textarea rows="2" data-review="makkelijk">${esc(rv.makkelijk||'')}</textarea></label></div>
@@ -257,7 +313,7 @@ function tabMeer(){
   $('#v-meer').innerHTML = `<div class="kaart" id="spaarpot"><h2>Spaarpot: ${saldo} punten</h2>${S.beloningen.map((b,i)=>`<div class="item"><span>${esc(b.naam)}<br><span class="klein">${b.prijs} punten</span></span><span class="rij"><button class="tekst" data-a="bel-weg" data-i="${i}">Weg</button><button class="knop lijn" data-a="bel-koop" data-i="${i}" ${saldo<b.prijs?'disabled style="opacity:.4"':''}>Verzilver</button></span></div>`).join('')}<div class="rij" style="flex-wrap:nowrap"><input type="text" id="bel-naam" placeholder="Eigen beloning" aria-label="Eigen beloning"><input type="text" inputmode="numeric" id="bel-prijs" placeholder="punten" aria-label="Punten" style="max-width:95px"><button class="knop lijn" data-a="bel-bij">+</button></div></div>
   <div class="kaart"><h2>Winnie's sportkastje</h2><svg id="kastwolk" style="width:180px;align-self:center;overflow:visible" role="img" aria-label="Winnie"></svg>${Object.entries(ACC).map(([id,a])=>{const van=S.gekocht.includes(id), aan=S.aan.includes(id); return `<div class="item"><span>${a.naam}<br><span class="klein">${van?'van jou':a.prijs+' punten'}</span></span><button class="knop lijn" data-a="acc" data-i="${id}" ${!van&&saldo<a.prijs?'disabled style="opacity:.4"':''}>${aan?'Uitdoen':van?'Aandoen':'Koop'}</button></div>`}).join('')}</div>
   <div class="kaart"><h2>Back-up</h2><p class="klein">Alles staat alleen op deze telefoon. ${S.laatsteBackup?'Laatste back-up: '+mooi(S.laatsteBackup)+'.':''}</p><button class="knop" data-a="backup-bestand">Back-up met foto's (bestand)</button><button class="knop lijn" data-a="backup-code">Kopieer back-up zonder foto's</button><label class="knop lijn wissel">Back-upbestand terugzetten<input type="file" id="terug-bestand" accept=".json,.txt,application/json,text/plain"></label><button class="tekst" data-a="backup-plak">Back-upcode plakken</button></div>
-  <div class="kaart"><h2>Instellingen</h2><label class="klein">Startgewicht in kg<input type="text" inputmode="decimal" id="startkg" value="${S.startgewicht!=null?komma(S.startgewicht):''}" placeholder="wordt je eerste weegmoment"></label></div>
+  <div class="kaart"><h2>Mijn profiel</h2><p class="klein">Je start, je streefpunt en je waarom.</p><button class="knop" data-a="profiel">Bekijken en aanpassen</button></div>
   <div class="kaart"><h2>Zo werkt het</h2><p>Niks moet. Je krijgt punten voor invullen en er zijn, wat het getal ook zegt.</p><p>Elke hele kilo onder je start is een feestje.</p><p>Een echt pingeltje voor het meten? Zet in je iPhone een herinnering op zondagochtend, elke 2 weken, vanaf 13 december.</p></div>`;
   winnie($('#kastwolk'), {vul:1});
 }
@@ -300,9 +356,20 @@ function bewaarGewicht(w){
   const k = kilos(); const nieuwFeest = k > S.gevierd; S.gevierd = k; bewaar(); render();
   if(nieuwFeest){ wasVol = null; feest(k===1?'De eerste kilo is eraf!':k+' kilo eraf!', 'Joepie, dit mag gevierd worden. 50 punten per kilo voor je spaarpot.'); }
   else checkFeest();
+  const streef = S.profiel?.streef;
+  if(streef!=null && S.startgewicht>streef && w<=streef && !S.doelGevierd){ S.doelGevierd = true; bewaar(); wasVol = null; feest('Je streefgewicht!','Kijk nou wat je gedaan hebt. Dit is een GROOT feest.'); }
 }
 const A = {
   tab: i => naar(i), dicht: () => dicht(),
+  profiel: () => { dicht(); concept(true); tekenWelkom(); return false; },
+  waarom: () => { vel(`${profielKaart()}<button class="knop" data-a="profiel">Aanpassen</button><button class="tekst" data-a="dicht">Sluiten</button>`); return false; },
+  'w-verder': () => { if(W.stap===1 && !gewichtenKloppen()) return false; W.stap++; tekenWelkom(); $('#welkom').scrollTop = 0; return false; },
+  'w-terug': () => { W.stap--; tekenWelkom(); $('#welkom').scrollTop = 0; return false; },
+  'w-doel': (i,el) => { const d = DOELEN[i], aan = !W.doelen.includes(d); W.doelen = aan ? [...W.doelen,d] : W.doelen.filter(x=>x!==d); el.setAttribute('aria-pressed',aan); return false; },
+  'w-klaar': () => { if(!gewichtenKloppen()) return false; bewaarProfiel(); return false; },
+  'w-later': () => { S.profiel = {ingevuld:false}; W = null; bewaar(); tekenWelkom(); return false; },
+  'w-backup': () => { W = null; tekenWelkom(); naar('meer'); return false; },
+  'w-sluit': () => { W = null; tekenWelkom(); return false; },
   'naar-spaarpot': () => naar('meer'),
   'naar-fotos': () => { naar('groei'); $('#fotokaart').scrollIntoView(); },
   kleur: i => { const d = dag(nu()); if(i==='ziek') d.ziek = !d.ziek; else { d.kleur = i; d.ziek = false; } },
@@ -360,7 +427,8 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('input', e => {
   const t = e.target;
-  if(t.dataset.veld){ const i = +t.dataset.m, m = zetMaaltijd(i); m[t.dataset.veld] = t.value; if(t.dataset.veld==='wat' && !m.tijd){ m.tijd = klok(); const tv = document.querySelector(`[data-veld=tijd][data-m="${i}"]`); if(tv) tv.value = m.tijd; } bewaar(); $('#sub-'+i).textContent = maaltijdSub(i,kijk(nu())); kop(); }
+  if(t.dataset.w && W && t.closest('#welkom')) W[t.dataset.w] = t.value;
+  else if(t.dataset.veld){ const i = +t.dataset.m, m = zetMaaltijd(i); m[t.dataset.veld] = t.value; if(t.dataset.veld==='wat' && !m.tijd){ m.tijd = klok(); const tv = document.querySelector(`[data-veld=tijd][data-m="${i}"]`); if(tv) tv.value = m.tijd; } bewaar(); $('#sub-'+i).textContent = maaltijdSub(i,kijk(nu())); kop(); }
   else if(t.id==='v-naam') nieuw.naam = t.value;
   else if(t.dataset.review){ const m = maandag(nu()); (S.review[m] = S.review[m]||{})[t.dataset.review] = t.value; bewaar(); }
 });
@@ -371,7 +439,6 @@ document.addEventListener('change', async e => {
     catch(err){ toast('Deze foto lukt niet. Probeer een andere.'); }
   } else if(t.id==='terug-bestand' && t.files[0]) zetTerug(await t.files[0].text());
   else if(t.id==='rechts'){ rechts = t.value; galerij(); }
-  else if(t.id==='startkg'){ const w = getal(t.value); S.startgewicht = (w && w>30 && w<300) ? w : null; S.gevierd = kilos(); bewaar(); }
 });
 let datumNu = nu();
 document.addEventListener('visibilitychange', () => { if(document.hidden) return; if(datumNu!==nu()){ datumNu = nu(); open = null; wasVol = null; render(); checkFeest(); } update(); });
@@ -381,3 +448,4 @@ async function update(){
 }
 if(navigator.storage && navigator.storage.persist) navigator.storage.persist();
 render(); checkFeest(); update();
+if(!S.profiel){ concept(false); tekenWelkom(); }

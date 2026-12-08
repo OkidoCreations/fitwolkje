@@ -58,7 +58,8 @@ input[type=text],input[type=time],textarea,select{width:100%;min-height:46px;bor
 .vel{background:#fff;width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:26px 26px 0 0;padding:22px 18px calc(22px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:14px}
 .confetti{position:fixed;top:-20px;width:10px;height:16px;border-radius:3px;z-index:50;pointer-events:none;animation:val 2.8s linear forwards}
 @keyframes val{to{transform:translateY(105vh) rotate(720deg)}}
-.balk{height:18px;border-radius:99px;background:var(--roze);overflow:hidden}
+#welkom{position:fixed;inset:0;background:var(--bg);z-index:30;overflow:auto;padding:env(safe-area-inset-top) 0 calc(30px + env(safe-area-inset-bottom))}
+.balk{flex-shrink:0;height:18px;border-radius:99px;background:var(--roze);overflow:hidden}
 .balk i{display:block;height:100%;background:var(--mint)}
 .item{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:2px solid var(--rand);padding:8px 0}
 table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px 4px;text-align:right;border-bottom:1px solid var(--rand)}td:first-child,th:first-child{text-align:left}
@@ -74,6 +75,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px 4px;t
 <section id="v-vandaag" class="wrap">
   <div class="kop"><div class="klein" id="datum"></div><svg id="wolk" role="img" aria-label="Winnie"></svg><div class="ballon" id="ballon"></div></div>
   <div class="stats" id="stats"></div>
+  <div id="waarom-knop" style="text-align:center;margin:-10px 0"></div>
   <div class="kaart" id="k-energie"></div>
   <div class="kaart" id="k-mini" hidden style="background:var(--mint-l)"></div>
   <div class="kaart" id="k-meet" hidden style="background:#fff8ea"></div>
@@ -93,7 +95,8 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px 4px;t
 <section id="v-meer" class="wrap" hidden></section>
 </main>
 <nav class="tabs" id="tabs"></nav>
+<div id="welkom" hidden></div>
 <div class="scherm" id="scherm" role="dialog" aria-modal="true"><div class="vel" id="vel"></div></div>
-<script src="app.js?v=20261208-1012"></script>
+<script src="app.js?v=20261208-1026"></script>
 </body>
 </html>
