@@ -1,4 +1,4 @@
-const APP_VERSIE = '20261208-1933';
+const APP_VERSIE = '20261212-1935';
 const OUTER = "M1922 978Q1916 949 1907 924Q1898 899 1886 875Q1873 851 1858 830Q1843 810 1832 798Q1820 786 1798 768Q1777 751 1752 738Q1726 724 1701 716Q1676 709 1651 706Q1626 704 1620 698Q1614 693 1612 682Q1609 670 1599 646Q1589 623 1570 595Q1550 567 1533 550Q1516 533 1498 520Q1481 506 1444 486Q1406 467 1380 459Q1354 451 1328 447Q1303 443 1270 443Q1238 443 1214 447Q1191 451 1172 457Q1153 463 1134 472Q1114 482 1090 500Q1065 518 1050 534Q1035 551 1029 554Q1023 556 1017 556Q1011 555 992 542Q973 529 953 519Q933 509 893 496Q853 483 812 478Q771 473 730 476Q689 479 652 488Q614 498 576 516Q537 534 508 555Q479 576 452 606Q425 635 410 662Q394 688 384 715Q375 742 371 769Q367 796 368 826Q369 856 364 862Q358 867 328 882Q297 896 266 920Q234 945 210 972Q187 999 168 1033Q148 1067 138 1094Q129 1122 125 1143Q121 1164 120 1194Q119 1224 122 1248Q125 1273 138 1312Q151 1352 161 1370Q171 1389 188 1412Q206 1436 224 1454Q242 1472 258 1485Q275 1498 294 1510Q312 1521 338 1533Q364 1545 409 1556Q454 1568 498 1570Q541 1572 588 1564Q634 1557 658 1549Q682 1541 701 1532Q720 1523 724 1523Q729 1523 738 1528Q748 1533 760 1552Q772 1570 792 1590Q812 1609 834 1624Q857 1639 879 1649Q901 1659 926 1666Q952 1674 981 1678Q1010 1683 1040 1684Q1069 1685 1108 1681Q1146 1677 1177 1670Q1208 1662 1230 1654Q1252 1646 1276 1634Q1300 1623 1320 1611Q1339 1599 1359 1584Q1379 1568 1396 1550Q1414 1533 1428 1516Q1441 1498 1452 1478Q1462 1459 1466 1456Q1470 1453 1481 1451Q1492 1449 1510 1454Q1528 1459 1550 1462Q1572 1465 1596 1464Q1620 1464 1635 1462Q1650 1459 1673 1452Q1696 1445 1714 1436Q1732 1428 1762 1408Q1791 1387 1813 1364Q1835 1342 1852 1318Q1870 1293 1884 1267Q1897 1241 1907 1212Q1917 1183 1923 1152Q1929 1120 1930 1088Q1932 1057 1930 1032Q1928 1007 1922 978Z";
 const INNER = "M1739 986Q1745 1012 1744 1034Q1742 1055 1740 1064Q1737 1073 1728 1091Q1718 1109 1706 1126Q1694 1143 1676 1159Q1658 1175 1648 1182Q1637 1190 1616 1198Q1596 1206 1566 1206Q1537 1206 1516 1200Q1496 1195 1477 1183Q1458 1171 1430 1144Q1402 1116 1386 1107Q1369 1098 1359 1096Q1349 1094 1327 1096Q1305 1099 1294 1104Q1284 1110 1276 1120Q1267 1130 1260 1148Q1252 1165 1251 1184Q1250 1204 1252 1220Q1255 1236 1254 1252Q1254 1267 1250 1290Q1246 1314 1240 1331Q1234 1348 1227 1358Q1220 1369 1209 1379Q1198 1389 1181 1397Q1164 1405 1146 1409Q1128 1413 1104 1416Q1079 1418 1049 1418Q1019 1417 996 1411Q974 1405 963 1398Q952 1390 948 1384Q943 1378 941 1368Q939 1357 939 1330Q939 1302 937 1289Q935 1276 926 1255Q918 1234 902 1214Q885 1194 875 1187Q865 1180 855 1176Q845 1172 832 1172Q820 1172 809 1178Q798 1183 785 1193Q772 1203 750 1226Q727 1250 698 1271Q669 1292 638 1306Q608 1319 578 1324Q547 1328 512 1324Q478 1319 455 1312Q432 1304 416 1296Q400 1288 390 1280Q379 1271 365 1254Q351 1236 342 1209Q334 1182 335 1164Q336 1147 344 1129Q351 1111 362 1098Q374 1086 391 1076Q408 1067 428 1062Q449 1058 462 1058Q475 1057 528 1060Q580 1062 596 1057Q611 1052 620 1044Q630 1035 638 1019Q646 1003 648 987Q649 971 642 955Q635 939 603 906Q571 873 566 850Q561 828 563 814Q565 799 574 780Q584 761 600 746Q617 732 629 724Q641 716 662 706Q684 697 702 693Q721 689 744 687Q766 685 792 687Q818 689 832 693Q847 697 859 704Q871 710 883 722Q895 733 907 752Q919 772 932 818Q944 865 954 884Q963 903 971 911Q979 919 988 924Q997 930 1010 934Q1022 938 1034 938Q1046 939 1062 933Q1078 927 1086 919Q1095 911 1102 900Q1109 890 1116 872Q1122 853 1128 808Q1134 762 1140 748Q1147 733 1156 721Q1165 709 1174 701Q1182 693 1206 681Q1229 669 1246 666Q1262 662 1284 664Q1305 666 1324 674Q1342 681 1356 690Q1370 700 1378 708Q1387 717 1394 730Q1402 742 1402 758Q1403 773 1392 814Q1380 856 1378 871Q1377 886 1380 896Q1383 906 1391 920Q1399 934 1411 946Q1423 957 1436 962Q1450 968 1474 966Q1498 965 1522 956Q1546 948 1582 926Q1618 903 1636 901Q1655 899 1668 904Q1682 908 1694 916Q1707 924 1720 942Q1733 960 1739 986Z";
 const SLEUTEL = 'fitwolkje-v1';
@@ -10,7 +10,7 @@ const MATEN = [['borsten','Borsten'],['taille','Taille'],['buik','Buik'],['heupe
 const POSES = [['voor','Voorkant'],['zij','Zijkant'],['achter','Achterkant']];
 
 /* ---------- opslag ---------- */
-const leeg = () => ({dagen:{}, vast:[], metingen:{}, trainingen:{}, spiegel:[], spiegelVolgende:null, trofee:[], review:{}, beloningen:[{naam:'Lekker lang in bad',prijs:150},{naam:'Nieuwe stiften',prijs:500}], gekocht:[], aan:[], uitgegeven:0, startgewicht:null, gevierd:0, fotoPunten:{}, start:null, laatsteBackup:null, backupLater:null, profiel:null, doelGevierd:false});
+const leeg = () => ({dagen:{}, vast:[], metingen:{}, trainingen:{}, spiegel:[], spiegelVolgende:null, trofee:[], review:{}, beloningen:[{naam:'Lekker lang in bad',prijs:150},{naam:'Nieuwe stiften',prijs:500}], gekocht:[], aan:[], uitgegeven:0, startgewicht:null, gevierd:0, fotoPunten:{}, start:null, laatsteBackup:null, backupLater:null, profiel:null, doelGevierd:false, droom:null});
 let S = leeg();
 try{ const r = localStorage.getItem(SLEUTEL); if(r) S = Object.assign(leeg(), JSON.parse(r)); }catch(e){}
 function bewaar(){ try{ localStorage.setItem(SLEUTEL, JSON.stringify(S)); }catch(e){ toast('Oeps, bewaren lukt niet. Maak even een back-up.'); } }
@@ -180,6 +180,40 @@ function profielKaart(){
   ${!wil.length && !p.waarom && !p.steun && !getallen.length?'<p class="klein">Nog leeg. Vul het in wanneer jij er zin in hebt.</p>':''}`;
 }
 
+/* ---------- droompotje ---------- */
+const euro = n => '€'+String(Math.round(n*100)/100).replace('.',',');
+function droomCijfers(){
+  const d = S.droom; if(!d) return null;
+  const doel = d.doelKilo, k = Math.min(kilos(), doel), verdiend = k*d.perKilo, totaal = doel*d.perKilo, echt = Math.min(d.overgemaakt||0, k);
+  return {d, doel, k, verdiend, totaal, echt, pct: doel ? k/doel : 0};
+}
+function flesje(pct){
+  const y = 146 - 110*pct;
+  return `<svg viewBox="0 0 120 170" style="width:120px;align-self:center" role="img" aria-label="Flesje dat zich vult"><defs><clipPath id="fles"><rect x="22" y="36" width="76" height="110" rx="18"/></clipPath></defs>
+  <rect x="48" y="6" width="24" height="16" rx="4" fill="#f4b440" stroke="#15006b" stroke-width="3"/><rect x="52" y="22" width="16" height="14" fill="#bca8c3" stroke="#15006b" stroke-width="3"/>
+  <rect x="22" y="36" width="76" height="110" rx="18" fill="#fff"/><rect x="22" y="${y}" width="76" height="130" fill="#f2cdd7" clip-path="url(#fles)"/>
+  <rect x="22" y="36" width="76" height="110" rx="18" fill="none" stroke="#15006b" stroke-width="4"/><path d="M34 52v34" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <text x="60" y="165" text-anchor="middle" font-size="13" fill="#15006b" font-weight="700">${Math.round(pct*100)}%</text></svg>`;
+}
+function droomKaart(){
+  const c = droomCijfers();
+  if(!c) return '<h2>Mijn droompotje</h2><p class="klein">Spaar voor iets moois: bij elke hele kilo die eraf gaat, gaat er een bedrag in je potje. Het mag een droom zijn die je anders nooit zou kopen.</p><button class="knop" data-a="droom-vel">Droompotje maken</button>';
+  const klaar = c.k >= c.doel;
+  return `<h2>${esc(c.d.naam)}</h2>${flesje(c.pct)}
+  <div class="stats" style="grid-template-columns:1fr 1fr"><div><b>${euro(c.verdiend)}</b><span class="klein">verdiend</span></div><div><b>${euro(c.totaal)}</b><span class="klein">doel</span></div></div>
+  <p class="klein" style="text-align:center">${klaar?'Gehaald! Je droom mag het huis in. 🎉':`Nog ${c.doel-c.k} kilo te gaan, ${euro(c.d.perKilo)} per kilo.`}</p>
+  <div class="item"><span><b>Echt in je potje gezet</b><br><span class="klein">${euro(c.echt*c.d.perKilo)} van ${euro(c.verdiend)}</span></span><span class="rij"><button class="tekst" data-a="droom-min">−</button><button class="knop lijn" data-a="droom-plus" ${c.echt>=c.k?'disabled style="opacity:.4"':''}>+ ${euro(c.d.perKilo)} gezet</button></span></div>
+  <button class="tekst" data-a="droom-vel" style="align-self:flex-start">Aanpassen</button>`;
+}
+function droomVel(){
+  const d = S.droom || {};
+  const doelStd = (S.startgewicht!=null && S.profiel?.streef!=null && S.startgewicht>S.profiel.streef) ? Math.floor(S.startgewicht-S.profiel.streef) : '';
+  vel(`<h2>Mijn droompotje</h2><label class="klein">Waar spaar je voor?<input type="text" id="dr-naam" value="${esc(d.naam||'')}" placeholder="Mijn droomluchtje"></label>
+  <label class="klein">Bedrag per kilo in euro<input type="text" inputmode="decimal" id="dr-euro" value="${d.perKilo!=null?komma(d.perKilo):''}" placeholder="20"></label>
+  <label class="klein">Hoeveel kilo wil je afvallen?<input type="text" inputmode="numeric" id="dr-kilo" value="${d.doelKilo||doelStd}" placeholder="20"></label>
+  <button class="knop" data-a="droom-bewaar">Bewaar</button>${S.droom?'<button class="tekst" data-a="droom-weg">Droompotje weghalen</button>':''}<button class="tekst" data-a="dicht">Sluiten</button>`);
+}
+
 /* ---------- Vandaag ---------- */
 let open = null, anders = {};
 function tekstWinnie(d){
@@ -336,6 +370,7 @@ function tabGroei(){
   const wk = weekdagen(nu()), m = maandag(nu()), rv = S.review[m]||{};
   const wins = Object.keys(S.dagen).filter(k=>S.dagen[k].win).sort().reverse().slice(0,10);
   $('#v-groei').innerHTML = `<div class="kaart">${profielKaart()}<button class="tekst" data-a="profiel" style="align-self:flex-start">Aanpassen</button></div>
+  ${S.droom?`<div class="kaart">${droomKaart()}</div>`:''}
   <div class="kaart"><h2>Mijn weeglijntje</h2>${grafiek()}${kilos()?`<p><b>🎉 ${kilos()} kilo gevierd</b></p>`:''}</div>
   <div class="kaart"><h2>Mijn maten</h2><p class="klein">Volgende meetmomentje: ${meetNodig()?'nu, als het uitkomt':mooi(volgende(nu(),14))}</p>${ms.length?`<table><tr><th>cm</th><th>Start</th><th>Nu</th><th>Verschil</th></tr>${MATEN.map(([id,n])=>{const a=eerste[id],b=laatste[id]; const v=a!=null&&b!=null?Math.round((b-a)*10)/10:null; return `<tr><td>${n}</td><td>${a!=null?komma(a):''}</td><td>${b!=null?komma(b):''}</td><td>${v==null?'':(v>0?'+':'')+komma(v)}</td></tr>`}).join('')}</table>`:''}<button class="knop" data-a="meten">Nu meten</button></div>
   <div class="kaart" id="fotokaart"><h2>Mijn foto's</h2><p class="klein">Volgende fotomomentje: ${fotoNodig()?'nu, als het uitkomt':mooi(volgende(nu(),28))}. Maak de foto eerst met je camera en kies hem hier. Bewaar het origineel ook zelf.</p><div id="galerij"></div></div>
@@ -356,6 +391,7 @@ function tabMeer(){
   $('#v-meer').innerHTML = `<div class="kaart" id="spaarpot"><h2>Spaarpot: ${saldo} punten</h2>${S.beloningen.map((b,i)=>`<div class="item"><span>${esc(b.naam)}<br><span class="klein">${b.prijs} punten</span></span><span class="rij"><button class="tekst" data-a="bel-weg" data-i="${i}">Weg</button><button class="knop lijn" data-a="bel-koop" data-i="${i}" ${saldo<b.prijs?'disabled style="opacity:.4"':''}>Verzilver</button></span></div>`).join('')}<div class="rij" style="flex-wrap:nowrap"><input type="text" id="bel-naam" placeholder="Eigen beloning" aria-label="Eigen beloning"><input type="text" inputmode="numeric" id="bel-prijs" placeholder="punten" aria-label="Punten" style="max-width:95px"><button class="knop lijn" data-a="bel-bij">+</button></div></div>
   <div class="kaart"><h2>Winnie's sportkastje</h2><svg id="kastwolk" style="width:180px;align-self:center;overflow:visible" role="img" aria-label="Winnie"></svg><p class="klein">Zo staat het Winnie. Wat je koopt blijft van jou, wisselen mag altijd.</p><div class="kast">${Object.entries(ACC).map(([id,a])=>{const van=S.gekocht.includes(id), aan=S.aan.includes(id), teWeinig=!van&&saldo<a.prijs; return `<div class="spulletje ${aan?'aan':''}"><svg id="pas-${id}" data-pas="${id}" role="img" aria-label="Winnie met ${a.naam}"></svg><b>${a.naam}</b><span class="klein">${van?(aan?'nu aan':'van jou'):a.prijs+' punten'}</span><button class="knop lijn" data-a="acc" data-i="${id}" ${teWeinig?'disabled style="opacity:.4"':''}>${aan?'Uitdoen':van?'Aandoen':'Koop'}</button></div>`}).join('')}</div></div>
   <div class="kaart"><h2>Back-up</h2><p class="klein">Alles staat alleen op deze telefoon. ${S.laatsteBackup?'Laatste back-up: '+mooi(S.laatsteBackup)+'.':''}</p><button class="knop" data-a="backup-bestand">Back-up met foto's (bestand)</button><button class="knop lijn" data-a="backup-code">Kopieer back-up zonder foto's</button><label class="knop lijn wissel">Back-upbestand terugzetten<input type="file" id="terug-bestand" accept=".json,.txt,application/json,text/plain"></label><button class="tekst" data-a="backup-plak">Back-upcode plakken</button></div>
+  ${S.droom?'':`<div class="kaart">${droomKaart()}</div>`}
   <div class="kaart"><h2>Mijn profiel</h2><p class="klein">Je start, je streefpunt en je waarom.</p><button class="knop" data-a="profiel">Bekijken en aanpassen</button></div>
   <div class="kaart"><h2>Zo werkt het</h2><p>Niks moet. Je krijgt punten voor invullen en er zijn, wat het getal ook zegt.</p><p>Elke hele kilo onder je start is een feestje.</p><p>Een echt pingeltje voor het meten? Zet in je iPhone een herinnering op zondagochtend, elke 2 weken, vanaf 13 december.</p></div>`;
   winnie($('#kastwolk'), {vul:1});
@@ -398,13 +434,20 @@ function bewaarGewicht(w){
   const d = dag(nu()); d.gewicht = w;
   if(S.startgewicht==null) S.startgewicht = w;
   const k = kilos(); const nieuwFeest = k > S.gevierd; S.gevierd = k; bewaar(); render();
-  if(nieuwFeest){ wasVol = null; feest(k===1?'De eerste kilo is eraf!':k+' kilo eraf!', 'Joepie, dit mag gevierd worden. 50 punten per kilo voor je spaarpot.'); }
+  if(nieuwFeest){ wasVol = null; feest(k===1?'De eerste kilo is eraf!':k+' kilo eraf!', 'Joepie, dit mag gevierd worden. 50 punten per kilo voor je spaarpot.'+(S.droom && k<=S.droom.doelKilo ? ' En '+euro(S.droom.perKilo)+' erbij voor '+S.droom.naam+'!' : '')); }
   else checkFeest();
   const streef = S.profiel?.streef;
   if(streef!=null && S.startgewicht>streef && w<=streef && !S.doelGevierd){ S.doelGevierd = true; bewaar(); wasVol = null; feest('Je streefgewicht!','Kijk nou wat je gedaan hebt. Dit is een GROOT feest.'); }
 }
 const A = {
   tab: i => naar(i), dicht: () => dicht(),
+  'droom-vel': () => { droomVel(); return false; },
+  'droom-bewaar': () => { const naam = $('#dr-naam').value.trim(), e = getal($('#dr-euro').value), kg = Math.round(getal($('#dr-kilo').value)||0);
+    if(!naam || !e || e<=0 || kg<1){ toast('Vul een naam, een bedrag per kilo en het aantal kilo in.'); return false; }
+    S.droom = {naam, perKilo:e, doelKilo:kg, overgemaakt:S.droom?.overgemaakt||0}; bewaar(); dicht(); render(); return false; },
+  'droom-weg': () => { S.droom = null; dicht(); },
+  'droom-plus': () => { const c = droomCijfers(); if(c && c.echt<c.k) S.droom.overgemaakt = c.echt+1; },
+  'droom-min': () => { if(S.droom && S.droom.overgemaakt>0) S.droom.overgemaakt--; },
   profiel: () => { dicht(); concept(true); tekenWelkom(); return false; },
   waarom: () => { vel(`${profielKaart()}<button class="knop" data-a="profiel">Aanpassen</button><button class="tekst" data-a="dicht">Sluiten</button>`); return false; },
   'w-verder': () => { if(W.stap===1 && !gewichtenKloppen()) return false; W.stap++; tekenWelkom(); $('#welkom').scrollTop = 0; return false; },
